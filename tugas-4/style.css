@@ -1,0 +1,166 @@
+body {                             /* Mengatur gaya dasar untuk seluruh halaman */
+  background-color: #f0f4f8;       /* Warna latar belakang halaman */
+  line-height: 1.6;                /* Jarak antar baris teks */
+  color: #333;                     /* Warna teks utama */
+  padding: 20px;                   /* Ruang dalam (padding) di tepi halaman */
+}
+
+/* ===== Container 1 (Header) ===== */
+.container1 {                      /* Area header utama */
+  background-color: #0062cb;       /* Warna latar belakang biru */
+  color: white;                    /* Warna teks putih */
+  text-align: center;              /* Rata tengah isi teks */
+  padding: 30px 20px;              /* Jarak dalam atas-bawah 30px, kiri-kanan 20px */
+  border-radius: 10px;             /* Membulatkan sudut kotak */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Bayangan halus di bawah elemen */
+}
+
+.container1 h1 {                   /* Gaya untuk judul di dalam container1 */
+  font-size: 32px;                 /* Ukuran font besar */
+  margin-bottom: 10px;             /* Jarak bawah 10px */
+}
+
+.container1 p {                    /* Gaya untuk paragraf di dalam container1 */
+  font-size: 15px;                 /* Ukuran teks paragraf */
+  font-style: italic;              /* Gaya miring */
+}
+
+/* ===== Container 2 (Content) ===== */
+.container2 {                      /* Area utama isi konten */
+  max-width: 800px;                /* Lebar maksimum 800px */
+  margin: 30px auto;               /* Tengah secara horizontal dengan jarak atas 30px */
+  background-color: #ffffff;       /* Warna latar belakang putih */
+  padding: 3px 190px;              /* Padding atas-bawah 3px, kiri-kanan 190px */
+  border-radius: 10px;             /* Sudut membulat */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Bayangan lembut */
+}
+
+/* ===== Section Tipografi ===== */
+.tipografi h2 {                    /* Gaya untuk judul dalam bagian tipografi */
+  font-size: 26px;                 /* Ukuran huruf besar */
+  color: #333;                     /* Warna abu tua */
+  margin-bottom: 15px;             /* Jarak bawah */
+  text-align: center;              /* Rata tengah */
+}
+
+.tipografi p {                     /* Paragraf di dalam tipografi */
+  font-size: 16px;                 /* Ukuran teks sedang */
+  color: #555;                     /* Warna abu-abu sedang */
+  line-height: 1.6;                /* Jarak antar baris */
+  text-align: justify;             /* Rata kiri-kanan */
+}
+
+.teks-merah {                      /* Kelas teks berwarna merah */
+  color: #d60000;                  /* Warna merah tua */
+  font-weight: bold;               /* Huruf tebal */
+}
+
+/* ===== Article ===== */
+article h2 {                       /* Judul dalam elemen <article> */
+  font-size: 24px;                 /* Ukuran font */
+  color: #333;                     /* Warna teks */
+  margin-bottom: 10px;             /* Jarak bawah */
+  text-align: center;              /* Rata tengah */
+}
+
+article p {                        /* Paragraf dalam artikel */
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* ===== Blockquote ===== */
+blockquote.border-left1 {          /* Gaya kutipan dengan garis kiri */
+  border-left: 5px solid #007bff;  /* Garis tebal biru di kiri */
+  background-color: #d7dff0;       /* Latar belakang biru muda */
+  padding: 13px 19px;              /* Jarak dalam */
+  margin: 20px auto;               /* Tengah dengan jarak atas bawah */
+  max-width: 800px;                /* Lebar maksimum */
+  font-style: italic;              /* Huruf miring */
+  color: #5164d4;                  /* Warna teks biru lembut */
+  border-radius: 5px;              /* Sudut membulat */
+  position: relative;              /* Agar elemen pseudo (::before) bisa diposisikan */
+  text-align: justify;             /* Rata kiri-kanan */
+}
+
+blockquote.border-left1::before {  /* Elemen pseudo sebelum isi blockquote */
+  content: "“";                    /* Menambahkan tanda kutip hiasan */
+  font-size: 30px;                 /* Ukuran besar */
+  position: absolute;              /* Posisi absolut */
+  left: 10px;                      /* Posisi dari kiri */
+  top: -5px;                       /* Posisi dari atas */
+  color: #007bff;                  /* Warna biru */
+}
+
+/* ===== Tips / Catatan ===== */
+footer.border-left2 {              /* Catatan di bawah dengan warna merah */
+  border-left: 5px solid #ff4d4d;  /* Garis tebal merah di kiri */
+  background-color: #fff3f3;       /* Latar merah muda */
+  padding: 13px 19px;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 5px;
+}
+
+.teks-merahh {                     /* Variasi teks merah */
+  color: #d60000;
+  font-weight: bold;
+}
+
+/* ===== Penulis ===== */
+footer.author {                    /* Area footer khusus penulis */
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 15px 20px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+}
+
+footer.author h4 {                 /* Gaya untuk nama penulis */
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+footer.author .main {              /* Elemen teks utama di dalam penulis */
+  background-color: #ffffff;
+  padding: 10px 15px;
+  border-radius: 5px;
+  display: inline-block;
+  color: #555;
+  font-weight: bold;
+}
+
+/* ===== Font Lokal ===== */
+/* ===== Font Bismillah untuk nama ===== */
+@font-face {                       /* Menambahkan font lokal */
+  font-family: 'BismillahFont';    /* Nama font yang didefinisikan */
+  src: url(font/Bismillah\ Script.ttf) format('truetype'); /* Sumber file font */
+}
+
+.main {                             /* Gaya teks utama menggunakan font lokal */
+  font-family: 'BismillahFont';
+  color: rgb(196, 0, 0);
+  font-size: 40px;
+  text-align: right;
+}
+
+body {                              /* Menimpa pengaturan body sebelumnya */
+  background-color: rgb(244, 244, 244); /* Warna latar belakang abu muda */
+}
+
+.teks-merah {                       /* Menimpa warna teks merah sebelumnya */
+  color: red;
+  font-weight: bold;
+}
+
+.teks-merahh {                      /* Menimpa variasi teks merah */
+  color: rgb(224, 2, 2);
+}
+
+h4 {                                /* Gaya umum untuk elemen <h4> */
+  text-align: right;                /* Rata kanan */
+  font-size: 40px;                  /* Ukuran besar */
+}
